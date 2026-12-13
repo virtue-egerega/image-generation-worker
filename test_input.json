@@ -1,0 +1,10 @@
+{
+  "input": {
+    "prompt": "A watercolor portrait of a friendly robot barista in a cozy cafe, warm morning light",
+    "negative_prompt": "blurry, low resolution, distorted hands",
+    "width": 1328,
+    "height": 1328,
+    "num_inference_steps": 50,
+    "seed": 42
+  }
+}

@@ -1,0 +1,5 @@
+# Lightweight deps for local MOCK_MODE testing (no torch, no GPU).
+runpod==2.5.0
+boto3==1.44.23
+pillow==13.0.0
+pytest==9.2.0
